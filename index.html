@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manjula K | Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+    background:#f4f7fc;
+}
+
+/* Navbar */
+.navbar{
+    background:linear-gradient(90deg,#141E30,#243B55);
+}
+.navbar-brand,.nav-link{
+    color:#fff !important;
+}
+.nav-link:hover{
+    color:#00c6ff !important;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#1f4037,#99f2c8);
+    color:white;
+    display:flex;
+    align-items:center;
+    text-align:center;
+}
+.hero img{
+    width:220px;
+    border-radius:50%;
+    border:6px solid rgba(255,255,255,0.6);
+    box-shadow:0 0 30px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+.hero img:hover{
+    transform:scale(1.05);
+}
+.btn-main{
+    background:#fff;
+    color:#1f4037;
+    border-radius:30px;
+    padding:10px 25px;
+    transition:0.3s;
+}
+.btn-main:hover{
+    background:#1f4037;
+    color:#fff;
+}
+
+/* Sections */
+.section{
+    padding:80px 0;
+}
+.section-title{
+    font-weight:700;
+    margin-bottom:40px;
+    position:relative;
+}
+.section-title::after{
+    content:'';
+    width:60px;
+    height:4px;
+    background:#1f4037;
+    display:block;
+    margin:10px auto;
+}
+
+/* Glass Card */
+.glass-card{
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+.glass-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Skill Bars */
+.skill{
+    margin-bottom:20px;
+}
+.progress{
+    height:10px;
+    border-radius:20px;
+}
+.progress-bar{
+    background:linear-gradient(90deg,#1f4037,#99f2c8);
+}
+
+/* Project Cards */
+.project-card{
+    border:none;
+    border-radius:20px;
+    transition:0.4s;
+}
+.project-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Timeline */
+.timeline{
+    border-left:4px solid #1f4037;
+    padding-left:20px;
+}
+.timeline-item{
+    margin-bottom:30px;
+}
+
+/* Footer */
+footer{
+    background:#141E30;
+    color:#fff;
+    padding:20px 0;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">Manjula K</a>
+<button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navmenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+<li class="nav-item"><a class="nav-link" href="#certifications">certifications</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div class="container">
+<img src="./profile.jpg.jpeg" alt="Profile">
+<h1 class="mt-4">Hi, I'm Manjula K</h1>
+<p>M.Sc Computer Science Graduate | Frontend Developer | Python Full Stack Learner</p>
+<a href="./Manjula-k-FlowCV-Resume-20260217.pdf" target="_blank" class="btn btn-main mt-3">Download Resume</a>
+</div>
+</section>
+
+<!-- Professional Summary -->
+<!-- Professional Summary -->
+<section class="section bg-light text-center">
+<div class="container">
+<h2 class="section-title">Professional Summary</h2>
+
+<div class="glass-card">
+
+<p>
+Enthusiastic and detail-oriented M.Sc Computer Science graduate with a solid foundation 
+in Frontend Development and a growing expertise in Python Full Stack Development. 
+Skilled in designing and developing responsive, user-friendly web applications 
+using modern technologies such as HTML, CSS, Bootstrap, JavaScript, and React.
+</p>
+
+<p>
+Hands-on experience in building real-time academic and internship projects including 
+an E-Commerce platform, Doctor Appointment Booking System, and Coffee Shop Website. 
+Strong understanding of web design principles, responsive layouts, 
+component-based development, and database fundamentals using MySQL.
+</p>
+
+<p>
+Quick learner with strong problem-solving abilities, excellent communication skills, 
+and the ability to adapt to new technologies efficiently. 
+Passionate about writing clean, maintainable code and contributing to innovative projects 
+that create meaningful user experiences.
+</p>
+
+<p>
+Seeking an entry-level opportunity as a Frontend or Full Stack Developer 
+to apply technical knowledge, gain industry exposure, and grow professionally 
+within a dynamic organization.
+</p>
+
+</div>
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="section text-center">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+
+<div class="glass-card">
+
+<p>
+I am a passionate and self-motivated M.Sc Computer Science graduate 
+with a strong interest in Frontend and Full Stack Development. 
+I enjoy transforming ideas into responsive, user-friendly, and visually appealing web applications.
+</p>
+
+<p>
+My core expertise includes HTML, CSS, Bootstrap, JavaScript, and React. 
+I am currently enhancing my backend development skills through Python Full Stack training 
+to become a complete Full Stack Developer.
+</p>
+
+<p>
+I have completed academic and practical projects such as an E-Commerce Website, 
+Doctor Appointment Booking System, and Coffee Shop Website, 
+which strengthened my understanding of responsive design, component-based architecture, 
+and modern UI principles.
+</p>
+
+<p>
+I am a quick learner who adapts easily to new technologies and enjoys solving real-world problems. 
+My goal is to contribute to innovative projects while continuously improving my technical and professional skills.
+</p>
+
+<ul class="text-start mt-4">
+<li>Strong foundation in Web Development fundamentals</li>
+<li>Good understanding of Responsive Design & UI/UX concepts</li>
+<li>Basic knowledge of Database Management using MySQL</li>
+<li>Experience working on real-time internship projects</li>
+<li>Effective communication skills in English & Tamil</li>
+<li>Team-oriented and deadline-focused mindset</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+
+<!-- Technical Skills -->
+<section id="skills" class="section bg-light">
+<div class="container">
+<h2 class="section-title text-center">Technical Skills</h2>
+
+<div class="row g-4">
+
+<!-- Frontend -->
+<div class="col-md-4">
+<div class="skill-card">
+<h5>Frontend Development</h5>
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>Bootstrap 5</li>
+<li>JavaScript (ES6)</li>
+</ul>
+</div>
+</div>
+
+<!-- Framework -->
+<div class="col-md-4">
+<div class="skill-card">
+<h5>Framework</h5>
+<ul>
+<li>React JS</li>
+</ul>
+</div>
+</div>
+
+<!-- Libraries -->
+<div class="col-md-4">
+<div class="skill-card">
+<h5>Libraries</h5>
+<ul>
+<li>Bootstrap Components</li>
+<li>React Hooks</li>
+</ul>
+</div>
+</div>
+
+<!-- Database -->
+<div class="col-md-6">
+<div class="skill-card">
+<h5>Database</h5>
+<ul>
+<li>MySQL</li>
+</ul>
+</div>
+</div>
+
+<!-- Currently Learning -->
+<div class="col-md-6">
+<div class="skill-card">
+<h5>Currently Learning</h5>
+<ul>
+<li>Python Full Stack Development</li>
+<li>Backend Integration</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- Projects -->
+<!-- Projects Section -->
+<section id="projects" class="section text-center">
+<div class="container">
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="row g-4 justify-content-center">
+
+<!-- E-Commerce Project -->
+<div class="col-md-5">
+<div class="project-card p-4">
+<h4>E-Commerce Website</h4>
+<p>
+Developed a fully responsive online shopping platform using 
+HTML, CSS, Bootstrap, and JavaScript.
+</p>
+
+<ul class="text-start">
+<li>Product listing & dynamic cart functionality</li>
+<li>Responsive design for all devices</li>
+<li>Interactive UI with clean layout</li>
+<li>Optimized page structure and styling</li>
+</ul>
+
+<p><strong>Technologies Used:</strong> HTML, CSS, Bootstrap, JavaScript</p>
+</div>
+</div>
+
+<!-- Doctor Appointment Project -->
+<div class="col-md-5">
+<div class="project-card p-4">
+<h4>Doctor Appointment Booking System</h4>
+<p>
+Built a healthcare appointment management system allowing users 
+to book appointments easily through a user-friendly interface.
+</p>
+
+<ul class="text-start">
+<li>React component-based structure</li>
+<li>Form validation and booking system</li>
+<li>Responsive dashboard layout</li>
+<li>Clean UI using Bootstrap</li>
+</ul>
+
+<p><strong>Technologies Used:</strong> HTML, CSS, Bootstrap, JavaScript, React</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Experience -->
+<!-- Professional Experience -->
+<section id="experience" class="section bg-light">
+<div class="container">
+<h2 class="section-title text-center">Professional Experience</h2>
+
+<div class="experience-timeline">
+
+<!-- Experience 1 -->
+<div class="experience-item">
+<div class="experience-content">
+<h5>Web Developer Intern</h5>
+<h6>Kaspon Techwork | June 2023</h6>
+<p>
+Completed internship as a Web Developer where I gained practical 
+experience in frontend development. Worked on responsive layouts, 
+UI improvements, and basic debugging tasks while enhancing 
+problem-solving skills.
+</p>
+</div>
+</div>
+
+<!-- Experience 2 -->
+<div class="experience-item">
+<div class="experience-content">
+<h5>Python Full Stack Developer Trainee</h5>
+<h6>Pumo Technovation | 2025 – 2026</h6>
+<p>
+Currently undergoing professional training in Python Full Stack Development.
+Working on backend integration, database connectivity, and 
+full-stack project development to strengthen end-to-end application skills.
+</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Certifications -->
+<!-- Certifications Section -->
+<section id="certifications">
+  <div class="container">
+    <h2 class="section-title text-center">Certifications</h2>
+
+    <div class="row mt-5">
+
+      <!-- IELTS -->
+      <div class="col-md-4 mb-4">
+        <div class="cert-card">
+          <h5>IELTS Certification</h5>
+          <h6>International English Language Testing System</h6>
+          <p>
+            Demonstrated proficiency in English communication including 
+            listening, reading, writing, and speaking skills. 
+            Developed strong professional communication abilities.
+          </p>
+        </div>
+      </div>
+
+      <!-- Hardware & Networking -->
+      <div class="col-md-4 mb-4">
+        <div class="cert-card">
+          <h5>Hardware & Networking</h5>
+          <h6>Computer Hardware and Network Fundamentals</h6>
+          <p>
+            Learned computer hardware components, troubleshooting, 
+            networking concepts, IP addressing, and system maintenance. 
+            Gained practical knowledge of basic networking setup.
+          </p>
+        </div>
+      </div>
+
+      <!-- Java Programming -->
+      <div class="col-md-4 mb-4">
+        <div class="cert-card">
+          <h5>Java Programming</h5>
+          <h6>CSC Computer Education</h6>
+          <p>
+            Completed Java programming course covering OOP concepts, 
+            control structures, and basic application development. 
+            Strengthened problem-solving and programming fundamentals.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<!-- Contact Section -->
+<section id="contact" class="section bg-light">
+<div class="container">
+<h2 class="section-title text-center">Contact Me</h2>
+
+<div class="row g-4">
+
+<!-- Contact Info -->
+<div class="col-md-5">
+<div class="contact-info-card">
+<h4>Get In Touch</h4>
+<p><strong>Name:</strong> Manjula K</p>
+<p><strong>Phone:</strong> 7358756589</p>
+<p><strong>Email:</strong> manjulakamal2002@gmail.com</p>
+<p><strong>Location:</strong> Chennai, Tamil Nadu, India</p>
+</div>
+</div>
+
+<!-- Contact Form -->
+<div class="col-md-7">
+<div class="contact-form-card">
+<form>
+
+<div class="mb-3">
+<input type="text" class="form-control custom-input" placeholder="Your Name" required>
+</div>
+
+<div class="mb-3">
+<input type="email" class="form-control custom-input" placeholder="Your Email" required>
+</div>
+
+<div class="mb-3">
+<textarea rows="4" class="form-control custom-input" placeholder="Your Message" required></textarea>
+</div>
+
+<button type="submit" class="btn submit-btn">Send Message</button>
+
+</form>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- Footer Section -->
+<footer class="footer-section">
+<div class="container text-center">
+
+<h4 class="mb-3">Manjula K</h4>
+<p>Frontend Developer | Python Full Stack Learner</p>
+
+<div class="social-icons mt-3">
+
+<a href="#" target="_blank"><i class="bi bi-github"></i></a>
+
+<a href="#" target="_blank"><i class="bi bi-linkedin"></i></a>
+
+<a href="#" target="_blank"><i class="bi bi-instagram"></i></a>
+
+<a href="mailto:manjulakamal2002@gmail.com">
+<i class="bi bi-envelope-fill"></i></a>
+
+</div>
+
+<hr class="my-4">
+
+<p class="copyright">
+© 2026 Manjula K | All Rights Reserved
+</p>
+
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
